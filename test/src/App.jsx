@@ -1,7 +1,13 @@
 function App() {
   return (
     <div>
-      <h1>Student Manager</h1>
+      <h1>Liste des étudiants</h1>
+
+      <ul>
+        <li>Amine</li>
+        <li>Sara</li>
+        <li>Youssef</li>
+      </ul>
     </div>
   );
 }
